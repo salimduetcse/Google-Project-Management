@@ -26,15 +26,13 @@ This repository contains my learning notes, practical exercises, assignments, te
 
 | Directory | Description |
 |---|---|
-| 01-Foundations-of-Project-Management | Fundamental project management concepts |
-| 02-Project-Initiation | Project initiation and project charter |
-| 03-Project-Planning | Project planning and scheduling |
-| 04-Project-Execution | Project execution and monitoring |
-| 05-Project-Closing | Project closure activities |
-| 06-Practical-Exercises | Hands-on exercises |
-| 07-Assignments | Course assignments |
-| 08-Templates | Project management templates |
-| Resources | Learning resources and references |
+| [01-Foundations-of-Project-Management](./01-Foundations-of-Project-Management/) | Fundamental project management concepts |
+| [02-Project-Initiation](./02-Project-Initiation/) | Project initiation and project charter |
+| [03-Project-Planning](./03-Project-Planning/) | Project planning and scheduling |
+| [04-Project-Execution](./04-Project-Execution/) | Project execution and monitoring |
+| [05-Agile-Project-Management](./05-Agile-Project-Management/) | Agile methodology and Scrum framework |
+| [06-Practical-Exercises](./06-Practical-Exercises/) | Hands-on practical exercises |
+| [07-Accelerate-with-AI](./07-Accelerate-with-AI/) | AI applications in project management |
 
 ## Key Topics
 
