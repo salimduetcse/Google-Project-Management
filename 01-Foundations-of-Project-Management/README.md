@@ -132,3 +132,13 @@ Three important things to remember:
 1. Every project has a beginning and an end.
 2. Every project has a specific objective and deliverables.
 3. Project management helps achieve objectives within agreed constraints.
+
+# Module-02 : Becoming a Expert Project Manager
+
+* Value of Project Manager: 
+    - Prioritization
+    - Delegation
+    - Effective Communication
+
+![alt text](images/image_04.png)
+
