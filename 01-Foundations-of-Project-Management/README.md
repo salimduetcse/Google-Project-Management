@@ -341,7 +341,9 @@ Key Deliverable: Project Closure Report.
 
 # Different Types of Project Management Methodologies
 
-* Waterfall Methodology : Waterfall is a traditional project management approach where work progresses through sequential phases. Each phase is generally completed before the next phase begins. 
+# Waterfall Methodology
+
+Waterfall is a traditional project management approach where work progresses through sequential phases. Each phase is generally completed before the next phase begins. 
 
         This is squential/linear approach.
 
@@ -373,7 +375,7 @@ When to use:
         - Documentation and approvals are important.
         - Changes during implementation are limited.
 
-* Agile Methodology: 
+# Agile Methodology 
 
     Agile is an iterative and incremental approach to project management that emphasizes collaboration,
     continuous feedback, adaptability, and delivering value frequently. Instead of delivering everything at the end, teams deliver work in smaller increments.
@@ -420,7 +422,8 @@ Example: Developing a digital banking application.
 
 
 
-* Scrum Framework: Scrum is an Agile framework used to manage complex work through short, fixed-length iterations  called Sprints. A Sprint typically lasts 1–4 weeks.
+# Scrum Framework
+     Scrum is an Agile framework used to manage complex work through short, fixed-length iterations  called Sprints. A Sprint typically lasts 1–4 weeks.
 
 | Component | Meaning |
 |---|---|
