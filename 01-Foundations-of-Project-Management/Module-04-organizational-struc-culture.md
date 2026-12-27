@@ -155,3 +155,9 @@ PMOs are often responsible for managing and allocating resources—such as peopl
 
 PMOs invest in and provide templates, tools, and software to help manage projects. They also play an important role in maintaining their organization’s project history. Once a project closes, they archive all of the documents created during the project for future reference and to capture lessons learned.
 
+# Introduction to change management
+
+The Process of delivering your completed project and getting people to adopt it.
+
+[text](Change-Management-Framework.pptx)
+
