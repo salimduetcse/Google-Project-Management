@@ -159,7 +159,7 @@ PMOs invest in and provide templates, tools, and software to help manage project
 
 The Process of delivering your completed project and getting people to adopt it.
 
-[Change Management Framework](Change-Management-Framework.pptx)
+[Change Management Framework](Change-Management-Framework.pdf)
 
 * References :
 
