@@ -25,7 +25,10 @@ It explains:
 # Types of Organizational Structures
 There are several common types of organizational structures.
 
-* Functional Organizational Structure: In this structure, employees are grouped according to their professional skills, expertise, or job functions.
+* Functional Organizational Structure
+
+In this structure, employees are grouped according to their professional skills, expertise, or job functions.
+
 Example: A software company may have separate departments:
 - Development Department
 - Database Department
@@ -44,7 +47,9 @@ Disadvantages:
 - Departments may focus on their own goals rather than organizational goals.
 - Decision-making can be slow.
 
-* Projectized Organizational Structure: In this structure, employees are organized around specific projects. A Project Manager has significant authority and responsibility for managing the project.
+* Projectized Organizational Structure
+
+ In this structure, employees are organized around specific projects. A Project Manager has significant authority and responsibility for managing the project.
 
 Example: A software company develops three projects:
 - Project A: Banking Management System
@@ -63,7 +68,9 @@ Disadvantages:
 - Employees may face uncertainty after project completion.
 - Higher operational costs.
 
-* Matrix Organizational Structure: A matrix structure combines functional and projectized organizational structures.
+* Matrix Organizational Structure
+
+A matrix structure combines functional and projectized organizational structures.
 
 Employees report to two managers:
 1. Functional Manager
@@ -85,7 +92,9 @@ Disadvantages:
 - Potential conflicts between managers.
 - Confusion about priorities and responsibilities.
 
-* Hybrid Organizational Structure : A hybrid structure combines two or more organizational structures, such as functional, projectized, and matrix structures. It allows organizations to choose a structure that meets their business requirements.
+* Hybrid Organizational Structure
+
+A hybrid structure combines two or more organizational structures, such as functional, projectized, and matrix structures. It allows organizations to choose a structure that meets their business requirements.
 
 Example: A banking software company may have permanent functional departments while creating dedicated project teams for CBS implementation.
 
@@ -124,7 +133,7 @@ Employees typically have two reporting relationships:
 
 A Project Management Office, or PMO, is a group within an organization that defines, sets, and helps maintain project management standards and processes throughout that organization. It often acts as a coordinated center for all of the organization’s projects, helping them run more smoothly and efficiently.
 
-* What are the functions of a PMO?
+# What are the functions of a PMO
 
 - Strategic planning and governance
 
