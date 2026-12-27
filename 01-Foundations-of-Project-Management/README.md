@@ -477,7 +477,7 @@ This process involves repetitive activities and consumes valuable time.
 
 ## Five Principles of Lean
 
-    ![alt text](<images/lean principles.png>)
+![alt text](images/lean_principles.png)
 
 | Principle | Explanation | IT Example |
 |---|---|---|
