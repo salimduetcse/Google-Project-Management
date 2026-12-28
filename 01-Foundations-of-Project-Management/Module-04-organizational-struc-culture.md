@@ -168,3 +168,31 @@ The Process of delivering your completed project and getting people to adopt it.
 2. Link_2: https://www.strategyzer.com/library/the-culture-map-a-systematic-intentional-tool-for-designing-great-company-culture
 
 3. Link_3: https://lucid.co/diagram/flowchart/tutorial
+
+# Governance
+
+Governance in business is the management framework within which decisions are made and accountability and responsibility are determined. In simple terms, governance is understanding who is in charge.
+
+# Corporate governance
+
+Each organization is governed by its own set of standards and practices that direct and control its actions. Those standards and practices are called corporate governance. Corporate governance is the framework by which an organization achieves its goals and objectives. Corporate governance is also a way to balance the requirements of the various corporate entities, such as stakeholders, management, and customers. Corporate governance affects every part of an organization, including action plans, internal and external controls, and performance measurements.
+
+# Project governance
+
+Project governance is the framework for how project decisions are made. Project governance helps keep projects running smoothly, on time, and within budget. Project governance involves all the key elements that make a project successful. It tells you what activities an organization does and who is responsible for those activities. Project governance covers policies, regulations, functions, processes, procedures, and responsibilities. 
+
+# How project and corporate governance intersect
+
+Project governance needs to be tailored to your organization's specific needs. These needs will influence how you implement and monitor the governance framework on your project. Project governance concerns those areas of corporate governance that are specifically related to project activities. Effective project governance ensures that an organization’s projects are aligned to the organization’s larger objectives, are delivered efficiently, and are sustainable. This includes:
+
+* Considering the long- and short-term interests of your organization
+* Making thoughtful decisions about which projects to take on and avoiding projects if you do not have  sufficient resources
+* Providing timely, relevant, and reliable information to the board of directors and other major stakeholders 
+* Eliciting the input and buy-in of senior managers since they are the decision-makers 
+* During the initiation phase, prioritizing clear, reachable, and sustainable goals in order to reduce confusion and conflict
+* During the planning phase, assigning ownership and accountability to an experienced team to deliver, monitor, and control the process 
+* During the execution phase, learning from mistakes and adapting to new or improved knowledge
+
+Corporate governance can involve clearing many hurdles before making decisions. These decisions can influence not only a single project, but the entire corporation.
+
+[Glossary of PM Terms definetion ](Course-1-Glossary-_-PM-Terms-and-Definitions.pdf)
