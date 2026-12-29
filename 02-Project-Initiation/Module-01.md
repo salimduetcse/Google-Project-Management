@@ -12,22 +12,20 @@ There are six key components of project initiation.
 5. Stakeholders
 6. Resources
 
-Let's understand each component with definitions and practical examples.
-1. Project Goals 
+### 1. Project Goals 
 Project goals describe what the project aims to achieve. They explain the main purpose and expected outcomes of a project.
 
 Why are they important?
-        - Provide clear direction.
-        - Help the team understand project objectives.
-        - Keep project activities focused on expected results.
+- Provide clear direction.
+- Help the team understand project objectives.
+- Keep project activities focused on expected results.
 
 Example: A bank wants to implement a Core Banking System (CBS).
-
 Project goal:
-        - Automate banking operations.
-        - Improve transaction processing speed.
-        - Reduce manual errors.
-        - Improve customer services.
+- Automate banking operations.
+- Improve transaction processing speed.
+- Reduce manual errors.
+- Improve customer services.
 
 2. Project Scope
 
@@ -42,39 +40,38 @@ Why is it important?
 Example: For a CBS implementation
 
 Included:
-        - Customer account management.
-        - Deposit and loan management.
-        - Fund transfers.
-        - Transaction processing.
+- Customer account management.
+- Deposit and loan management.
+- Fund transfers.
+- Transaction processing.
 Excluded:
-        - Mobile banking application development.
-        - Third-party payment gateway integration (if not included in the agreement).
+- Mobile banking application development.
+- Third-party payment gateway integration (if not included in the agreement).
 
 3. Deliverables
 Deliverables are the specific products, services, documents, or results that a project must produce.
 
 Why are they important?
-        - Identify expected project outputs.
-        - Help measure project progress.
-        - Provide evidence of completed work.
-Example:
-
-CBS implementation deliverables:
-        - Installed CBS application.
-        - Configured Oracle Database.
-        - Data migration completion report.
-        - User training documentation.
-        - System testing report.
-        - Production deployment.
+- Identify expected project outputs.
+- Help measure project progress.
+- Provide evidence of completed work.
+Example: CBS implementation deliverables
+- Installed CBS application.
+- Configured Oracle Database.
+- Data migration completion report.
+- User training documentation.
+- System testing report.
+- Production deployment.
 4. Success Criteria
 
 Success criteria are measurable conditions used to determine whether a project has achieved its objectives successfully.
 
 Why are they important?
-        - Help evaluate project performance.
-        - Define measurable expectations.
-        - Make it easier to determine project completion.
-Example: For a CBS implementation:
+- Help evaluate project performance.
+- Define measurable expectations.
+- Make it easier to determine project completion.
+
+Example: For a CBS implementation
 
 | Success Criteria | Target |
 |---|---|
@@ -89,11 +86,12 @@ Example: For a CBS implementation:
 Stakeholders are individuals, groups, or organizations that are involved in, influence, or are affected by a project.
 
 Why are they important?
-    - Help identify project requirements.
-    - Support decision-making.
-    - Improve communication.
-    - Help manage expectations.
-Examples: For a CBS implementation:
+- Help identify project requirements.
+- Support decision-making.
+- Improve communication.
+- Help manage expectations.
+
+Examples: For a CBS implementation
 
 | Stakeholder | Responsibility |
 |---|---|
@@ -110,23 +108,22 @@ Examples: For a CBS implementation:
 Resources are the people, money, equipment, technology, materials, and tools required to complete a project.
 
 Why are they important?
-        - Ensure project activities have sufficient support.
-        - Help manage project budgets.
-        - Improve team productivity.
-        - Support timely project completion.
-Examples:
+- Ensure project activities have sufficient support.
+- Help manage project budgets.
+- Improve team productivity.
+- Support timely project completion.
 
-For a CBS implementation:
+Examples: For a CBS implementation
 
 6. Resources
 
 Resources are the people, money, equipment, technology, materials, and tools required to complete a project.
 
 Why are they important?
-        - Ensure project activities have sufficient support.
-        - Help manage project budgets.
-        - Improve team productivity.
-        - Support timely project completion.
+- Ensure project activities have sufficient support.
+- Help manage project budgets.
+- Improve team productivity.
+- Support timely project completion.
 Examples: For a CBS implementation.
 
 | Resource Type | Examples |
