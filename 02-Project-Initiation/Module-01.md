@@ -145,3 +145,57 @@ Summary: Six Key Components
 | Success Criteria | How will we measure success? | Defines measurable results |
 | Stakeholders | Who is involved or affected? | Identifies interested parties |
 | Resources | What do we need? | Identifies required resources |
+
+# Cost-Benefits Analysis (CBA)
+
+Cost-Benefit Analysis (CBA) is a systematic process of comparing the total expected costs of a project with its total expected benefits to determine whether the project is financially worthwhile.
+Cost-Benefit Analysis helps us determine whether the benefits of a project are greater than its costs.
+It helps project managers and stakeholders make informed decisions before starting a project.
+
+## The benefits of a cost-benefit analysis
+
+A cost-benefit analysis can minimize risks and maximize gains for projects and organizations. It can help you communicate clearly with stakeholders and executives and keep your project on track. Because this type of analysis uses objective data, it can help reduce biases and keep stakeholder self-interest from influencing decisions. 
+
+Comparing a project’s benefits to its costs can help you make a strong business case to stakeholders and leadership and ensure your organization pursues the most profitable or useful projects. Organizations use cost-benefit analysis to reduce waste and invest their resources responsibly.
+
+* Guiding questions for a cost-benefit analysis
+
+When you’re pursuing a project, the benefits should outweigh the costs. It’s important for you and your stakeholders to consider questions like the ones that follow early on, while you prepare the proposal.
+
+To determine the benefits of a project, you might ask:
+- What value will this project create? 
+- How much money could this project save our organization? 
+- How much money will it bring in from existing customers?
+- How much time will it save? 
+- How will it improve the customer experience?
+
+And to determine the costs of a project, consider questions such as:
+
+- How much time will people have to spend on this project?
+- What are the one-time costs?
+- Are there any ongoing costs?
+- What about long-term costs? 
+
+### CBA formula 
+![alt text](images/cba_formula.png)
+
+In this formula, G represents the financial gains you expect from the project, and C represents the upfront and ongoing costs of your investment in the project. 
+
+For example, imagine your project costs $6,000 up front plus $25 per month for 12 months. Twenty-five dollars for 12 months equals $300 per year, meaning your total cost is $6,300. You estimate that the project will bring in $10,000 in revenue over the course of that year. That leaves you with: 
+
+G = $10,000 </br>
+C = $6,300 </br>
+Now, using the formula above, you plug in the amounts as follows: 
+($10,000 - $6,300) ÷ $6,300 = ROI
+Then you proceed with the calculation: 
+First, inside the parentheses:  10,000 - 6,300 = $3,700 </br>
+Next, $3,700 ÷ $6,300 = 0.5873 </br>
+Finally, 0.5873  x 100 = 58.7%  </br>
+
+The ROI comes to 0.587, or 58.7%. Given a strong ROI tends to be anything above 10%, you find 58.7% to be a strong ROI, so you decide to pursue the project.
+
+To learn more about performing a cost-benefit analysis, check out these articles:
+
+- pm study [https://pmstudycircle.com/cost-benefit-analysis/]
+- Project Manager [https://www.projectmanager.com/blog/cost-benefit-analysis-for-projects-a-step-by-step-guide]
+
