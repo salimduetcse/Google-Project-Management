@@ -51,33 +51,6 @@ A good project goal should follow the SMART framework.
 Example - Improve CBS transaction processing performance by 30% within six months. 
 This is a SMART goal because it has a specific target, measurable improvement, and deadline.
 
-## Project Scope
-
-    Project scope defines the boundaries of a project. It describes what work will be performed, what deliverables will be produced, and what activities will not be included.
-
-Project scope explains what is included and what is excluded from the project.
-
-A. In Scope (Included) - Activities and deliverables that are part of the project.
-
-Example: Developing a new banking application.
-- Develop web applications.
-- Integrate payment gateways.
-- Implement database functionality.
-- Provide user training.
-- Perform system testing.
-B. Out of Scope (Excluded) - Activities or deliverables that are not part of the project.
-
-Example:
-- Developing a mobile application.
-- Purchasing new hardware.
-- Providing 24/7 support after project completion.
-
-### Scope Creep
-
-Scope creep occurs when additional features, requirements, or activities are added to a project without proper evaluation or approval.
-
-Example: A bank initially plans to develop a web-based CBS application. Later, stakeholders request mobile banking, ATM integration, and additional reporting features without changing the budget or timeline.
-This is an example of scope creep.
 
 ### Project Success Criteria
 
@@ -197,4 +170,163 @@ https://www.whatmatters.com/resources/google-okr-playbook
 
 https://www.perdoo.com/resources/blog/okr-and-project-management
 
+
+
+## Project Scope
+
+    Project scope defines the boundaries of a project. It describes what work will be performed, what deliverables will be produced, and what activities will not be included.
+
+Project scope explains what is included and what is excluded from the project.
+
+A. In Scope (Included) - Activities and deliverables that are part of the project.
+
+Example: Developing a new banking application.
+- Develop web applications.
+- Integrate payment gateways.
+- Implement database functionality.
+- Provide user training.
+- Perform system testing.
+B. Out of Scope (Excluded) - Activities or deliverables that are not part of the project.
+
+Example:
+- Developing a mobile application.
+- Purchasing new hardware.
+- Providing 24/7 support after project completion.
+
+### Scope Creep
+
+Scope creep occurs when additional features, requirements, or activities are added to a project without proper evaluation or approval.
+
+Example: A bank initially plans to develop a web-based CBS application. Later, stakeholders request mobile banking, ATM integration, and additional reporting features without changing the budget or timeline.
+This is an example of scope creep.
+
+### What are Triple Constraints?
+
+The Triple Constraints (also known as the Project Management Triangle or Iron Triangle) represent three major factors that determine a project's success:
+
+
+    1. Scope – What work needs to be completed?
+    2. Time – How long will the project take?
+    3. Cost – How much money or resources are required?
+These three constraints are interconnected. A change in one constraint can affect the other two.
+
+                  SCOPE
+             (What to deliver)
+                   /\
+                  /  \
+                 /    \
+                /      \
+               / PROJECT\
+              / SUCCESS  \
+             /____________\
+          TIME            COST
+       (When?)         (How much?)
+
+### Three Components Explained
+
+A. Scope
+
+Scope defines the work, activities, features, and deliverables that must be completed to achieve the project objectives.
+
+Example: Core Banking System implementation.
+
+    - Develop banking modules.
+    - Migrate customer data.
+    - Integrate payment gateways.
+    - Perform system testing.
+    - Train bank employees.
+If additional modules are requested, the project scope increases. Increasing scope may require additional time, budget, and resources.
+
+B. Time (Schedule)
+
+Time refers to the duration required to complete the project activities and deliver the project.
+
+When will the project be completed?
+
+Example:
+
+
+| Activity | Duration |
+|---|---:|
+| Requirement Analysis | 2 weeks |
+| System Design | 3 weeks |
+| Development | 8 weeks |
+| Testing | 4 weeks |
+| Deployment | 2 weeks |
+| **Total** | **19 weeks** |
+
+C. Cost (Budget)
+
+    Cost represents the financial resources required to complete the project.
+
+How much will the project cost?
+
+Example:
+| Cost Components | Budget |
+|---|---:|
+| Software Development | $20,000 |
+| Hardware Infrastructure | $15,000 |
+| Database Licensing | $10,000 |
+| Testing | $5,000 |
+| Training | $5,000 |
+| **Total** | **$55,000** |
+
+### Relationship amoung Triple constraints
+
+| Change | Possible Impact |
+|---|---|
+| Increase Scope | More time and cost may be required. |
+| Reduce Time | Additional resources or reduced scope may be necessary. |
+| Reduce Cost | Scope may need to decrease or delivery may take longer. |
+| Increase Budget | More resources may help reduce delivery time. |
+| Reduce Scope | Project may finish earlier and cost less. |
+
+Example: Banking Software Project, Suppose a bank plans to implement a new Core Banking System (CBS).
+
+| Constraint | Initial Plan |
+|---|---|
+| Scope | 10 banking modules |
+| Time | 12 months |
+| Cost | $500,000 |
+
+Now, stakeholders request five additional banking modules.
+
+What happens?
+- Scope: Increases from 10 to 15 modules.
+- Time: May increase from 12 to 15 months.
+- Cost: May increase from $500,000 to $650,000.
+This demonstrates how changing one constraint can affect the other constraints.
+
+| Constraint | Key Question | Meaning |
+|---|---|---|
+| Scope | What? | Work and deliverables |
+| Time | When? | Project duration |
+| Cost | How much? | Project budget |
+
+Remember:
+
+- Scope = What we deliver.
+- Time = When we deliver.
+- Cost = How much we spend.
+- Quality = How well we deliver.
+Interview / Exam Questions
+Q1. What are the triple constraints of project management?
+
+The triple constraints are Scope, Time, and Cost. They are interconnected factors that influence project planning and execution.
+
+Q2. What happens when project scope increases?
+
+Increasing project scope may require additional time, budget, and resources.
+
+Q3. Why are triple constraints important?
+
+They help project managers balance project requirements, deadlines, and budgets to achieve successful project delivery.
+
+Q4. What is the Iron Triangle?
+
+The Iron Triangle is another name for the Triple Constraints model, representing Scope, Time, and Cost.
+Final Revision Formula
+Project Success = Balanced Scope + Time + Cost + Required Quality
+
+A successful project manager must continuously monitor and balance these constraints throughout the project lifecycle.
 
