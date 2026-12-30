@@ -113,3 +113,88 @@ Example:
 - Number of system defects.
 - Customer satisfaction score.
 - Project budget variance.
+
+## OKRs – Objectives and Key Results
+
+        OKR stands for Objectives and Key Results.
+
+OKRs are a goal-setting framework used by organizations and project teams to define what they want to achieve and measure their progress toward achieving those goals.
+
+        - Objective: What do we want to achieve?
+        - Key Results: How will we measure our progress?
+OKRs help organizations align individual, team, and organizational goals with business strategies.
+
+### Components of OKRs
+A. Objectives
+
+    An Objective describes a specific goal or direction that an organization or project team wants to achieve.
+
+Characteristics:
+
+        - Clear and understandable.
+        - Inspirational and motivating.
+        - Qualitative rather than quantitative.
+        - Time-bound, usually quarterly or annually.
+        - Aligned with organizational strategy.
+
+Example: "Improve the performance and reliability of the Core Banking System." This explains what the team wants to accomplish.
+
+B. Key Results
+        Key Results are measurable outcomes that indicate whether the objective has been achieved.
+
+Characteristics:
+
+        - Specific and measurable.
+        - Quantifiable.
+        - Time-bound.
+        - Outcome-focused.
+        - Used to track progress.
+Example: For the objective of improving CBS performance.
+
+        - Reduce average transaction processing time by 40%.
+        - Achieve 99.99% system availability.
+        - Reduce database query response time by 50%.
+        - Reduce critical production incidents by 60%.
+
+These measurable results indicate whether the objective is being achieved.
+
+## OKR vs KPI
+
+| Comparison | OKR | KPI |
+|---|---|---|
+| Full Form | Objectives and Key Results | Key Performance Indicator |
+| Purpose | Set and achieve goals | Measure performance |
+| Focus | Desired change or improvement | Ongoing performance |
+| Structure | Objective + Key Results | Measurable indicator |
+| Usage | Strategic planning | Performance monitoring |
+| Example | Improve database performance by 40% | Database uptime: 99.99% |
+
+Remember:
+- OKRs define what you want to achieve.
+- KPIs measure how well something is performing.
+
+## OKR vs SMART Goals
+
+| SMART Goals | OKRs |
+|---|---|
+| Specific | Objective |
+| Measurable | Key Results |
+| Achievable | Ambitious but realistic |
+| Relevant | Aligned with organizational strategy |
+| Time-bound | Defined measurement period |
+
+SMART is a framework for creating effective goals, while OKRs connect objectives with measurable outcomes.
+
+![OKRs](images/OKR.png)
+
+![company_OKR](images/company_oks.png)
+
+![project_level_OKRs](images/project_level.png)
+
+OKRs and SMART goals: What's the Difference https://www.whatmatters.com/resources/okrs-smart-goals-difference-between 
+
+https://www.whatmatters.com/resources/google-okr-playbook 
+
+https://www.perdoo.com/resources/blog/okr-and-project-management
+
+
